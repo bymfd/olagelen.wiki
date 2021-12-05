@@ -1,7 +1,7 @@
 # How create olagelen level
 
 * Download godot game engine [HERE](https://godotengine.org/download)
-* Download game base from levels branch
+* Download game this main branch
 * Open godot end import game
 * Open /Levels/Level0.tscn in FileSystem window
 * Duplicate Level0.tscn with new name
